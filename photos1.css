@@ -1,0 +1,13 @@
+body{
+    background-color: aquamarine;
+    display: grid;
+}
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 50%;
+}
+
+.card{
+    margin-top: 8px;
+    font-size: larger;
+}
